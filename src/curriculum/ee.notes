@@ -1,0 +1,48 @@
+Think of a current of two amperes as two coulombs passing a point each second. Voltage tells you the energy change for each coulomb.
+A wire can bend many times without becoming a new node. Label endpoints first and compare those labels before simplifying a drawing.
+An open ideal switch can have a nonzero voltage across it even when current is zero. Zero current alone does not imply zero voltage.
+Doubling a uniform conductor’s length doubles its resistance at fixed area and temperature. Doubling its area halves resistance under the same assumptions.
+For a 3 kΩ and 1 kΩ series pair, three quarters of the total drop lies across the larger resistor. Check that both drops add to the source.
+A second positive resistance in parallel adds a path for current. Equivalent resistance must fall below the smaller branch resistance.
+A 20 W load operating for half an hour uses 10 Wh. Reporting watts alone leaves the duration and total energy unspecified.
+Model the voltmeter as another parallel resistance. If it is comparable to the measured resistor, the divider changes appreciably during measurement.
+Choose arrows before solving. A negative branch current indicates flow opposite the assumed direction and is a valid result.
+Reverse the loop traversal and every signed term reverses. The predicted physical currents should stay the same.
+A floating ideal source fixes a voltage difference without specifying its own current. Write current balance for the enclosing boundary and add the source constraint.
+Two clockwise mesh variables cross their shared resistor in opposite directions. Subtract them before computing its drop.
+An equivalent circuit preserves what an external load sees. Internal heat dissipation in the replacement need not match the original network.
+Power contains squared terms. Squaring a sum produces a cross term that disappears if individual powers are simply added.
+Doubling voltage at fixed capacitance doubles charge and quadruples energy. Keep the distinction when comparing storage options.
+A finite voltage changes inductor current over time. Instantaneously changing current would require an impulse in the ideal model.
+After one time constant about 37 percent of the original gap to the final value remains. This works for both charging and discharging.
+A centered sine and a symmetric square wave with the same peak have different RMS values because the square wave stays at full magnitude.
+Add complex impedances in rectangular form before finding magnitude. Adding magnitudes loses cancellation between opposing imaginary parts.
+A reactive element can exchange energy every cycle while delivering zero mean power. Its current still contributes to apparent power.
+A cutoff marks a reference gain, not an abrupt wall. A first-order low-pass still passes some amplitude well above cutoff.
+At series resonance the imaginary parts cancel. Resistance still limits current and determines the sharpness of the peak.
+A constant forward drop is a model choice for an operating range. Replacing it with an ideal short can change whether a second branch conducts.
+In an ideal long-channel enhancement NMOS, compare drain-source voltage with gate overdrive after confirming the gate is above threshold.
+Nearly equal input voltages do not imply current flows between inputs. The feedback path is external and the ideal input currents are zero.
+Linearization uses the tangent near a bias point. Doubling a large perturbation need not double the response once curvature matters.
+A sampled sequence alone may fit several analog frequencies. Remove unwanted high-frequency content before sampling because the ambiguity cannot generally be undone later.
+One extra bit doubles the number of codes for a fixed range. This halves ideal bin width but cannot restore a clipped input.
+Two equivalent Boolean expressions can yield different transient behavior. An output may briefly glitch when paths arrive at different times.
+A slower clock can provide more setup time. It may leave a same-edge hold violation untouched because that problem concerns the earliest arriving data.
+A Moore output depends on the current state. A Mealy output can also respond directly to an input before a state transition.
+A four-sample moving average produces four equal nonzero outputs for a unit impulse from rest. A recursive smoother can retain a decaying tail.
+A longer observation narrows the spacing between transform bins. Zero padding samples the spectrum more densely without collecting new information.
+For a causal filter, an impulse response with a nondecaying constant tail is not absolutely summable. Try feeding it a constant input.
+Phase matters where loop magnitude reaches one. Inspect multiple crossings separately before relying on a single quoted margin.
+Two capacitor voltages tied in parallel cannot vary independently. Counting storage elements without checking constraints can overstate model order.
+Ideal steady-state formulas assume an operating mode and ignore losses. Near extreme duty ratios those assumptions become particularly important.
+As back EMF approaches supply voltage, less voltage remains across winding resistance. Under fixed excitation, less current also means less torque.
+A matched load returns no ideal reflected wave. A returning pulse travels twice the line length, which matters when estimating a discontinuity’s location.
+Use ten times the logarithm of a power ratio for decibels. A factor of twenty applies to amplitude ratios under appropriate equal-impedance conditions.
+An input changing rapidly converts small timing uncertainty into large amplitude errors. Compare equal-amplitude signals at different frequencies.
+A timer can start sampling periodically even when processing time varies. Capture acquisition timestamps so delayed reporting does not shift the estimated sample time.
+Improving one path can reveal another as critical. Recompute all margins after redistributing stages, including the shortest paths relevant to hold.
+A synchronized control bit can settle while related data still changes. Independent bit synchronizers do not by themselves preserve a multibit word.
+A matched resistive load makes the numerator of the reflection coefficient zero. A smaller load produces a negative reflection, indicating polarity reversal.
+Two equally sized errors that always move together do not cancel statistically. Include covariance before claiming a root-sum-square margin.
+Small steady resistance does not guarantee a small transient dip. Parasitic inductance makes the rate of current change matter as well.
+A result exactly on a nominal limit leaves no allowance for model error. State what was varied and which combinations remain untested.

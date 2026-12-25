@@ -1,0 +1,337 @@
+.collegeGrid,
+.catlist,
+.courseRows {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.collegeArt,
+.cover.schoolCover:not(.small) {
+  display: block;
+  aspect-ratio: 1.74;
+  width: 100%;
+}
+.collegeArt,
+.cover.schoolCover {
+  background-image: url(@schools@);
+  background-size: 304% 204%;
+}
+.schoolArt0 {
+  background-position: 0 0;
+}
+.schoolArt1 {
+  background-position: 50% 0;
+}
+.schoolArt2 {
+  background-position: 100% 0;
+}
+.schoolArt3 {
+  background-position: 0 100%;
+}
+.schoolArt4 {
+  background-position: 50% 100%;
+}
+.schoolArt5 {
+  background-position: 100% 100%;
+}
+.facTile,
+.catItem,
+.subjectLine {
+  display: grid;
+  text-align: left;
+  align-items: center;
+  justify-content: stretch;
+  overflow: hidden;
+  background: var(--paper);
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  gap: 0;
+}
+.facTile {
+  grid-template-rows: auto 1fr;
+  align-items: start;
+}
+.facInfo {
+  display: grid;
+  gap: 7px;
+  padding: 19px 22px 24px;
+}
+.facInfo strong {
+  font: normal clamp(1.65rem, 2.35vw, 2.65rem)/1.07 var(--face);
+  letter-spacing: -0.047em;
+}
+.facInfo small,
+.subjectLine small,
+.catItem small {
+  color: var(--dim);
+  font-size: 0.91rem;
+  line-height: 1.4;
+}
+.facTile:hover,
+.catItem:hover,
+.subjectLine:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.college {
+  padding-top: 27px;
+  gap: 22px;
+}
+.college .row {
+  flex-wrap: wrap;
+}
+.college h1 {
+  font-size: clamp(2.6rem, 4.8vw, 5rem);
+  line-height: 1.03;
+}
+.college select#degreePick {
+  width: auto;
+  max-width: 100%;
+}
+.catControls,
+.bookSplit {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+}
+.bookSplit {
+  grid-template-columns: 1.5fr 1fr;
+  gap: clamp(20px, 4vw, 58px);
+}
+.facHead {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  border: 1px solid var(--line);
+  align-items: center;
+  overflow: hidden;
+  border-radius: 23px;
+  background: var(--paper);
+}
+.facHead > .stack {
+  padding: clamp(20px, 3.1vw, 50px);
+  gap: 16px;
+}
+.facHead .collegeArt {
+  align-self: stretch;
+  aspect-ratio: 1.74;
+  min-width: 0;
+}
+.facMeter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.facMeter b {
+  flex: none;
+  font-size: 0.9rem;
+}
+.termBar {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 6px;
+}
+.termBar button {
+  border-radius: 10px;
+  font-size: 0.93rem;
+  padding: 6px 3px;
+}
+.termBar .current,
+.termBar button.current:hover,
+.college .chip.active {
+  background: #1c293c;
+  color: white;
+}
+.courseRows,
+.catlist {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.subjectLine {
+  grid-template-columns: 42px minmax(0, 1fr) 35px;
+  gap: 13px;
+  padding: 22px;
+}
+.subjectLine strong,
+.catItem strong {
+  display: block;
+  font-size: 1.13rem;
+  letter-spacing: -0.03em;
+  line-height: 1.24;
+  margin-bottom: 5px;
+}
+.catItem strong {
+  margin-top: 4px;
+}
+.catItem {
+  grid-template-columns: 1fr auto;
+  padding: 18px;
+  gap: 14px;
+}
+.stepNumber {
+  font: normal 1.6rem var(--face);
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+.bookStatus {
+  color: var(--dim);
+  text-align: right;
+}
+.capstone {
+  background: #14223e;
+  color: white;
+  padding: clamp(24px, 3vw, 40px);
+}
+.capstone .eyebrow {
+  color: #ffab7d;
+}
+.capstone h3 {
+  font-weight: 500;
+  font-size: 1.26rem;
+  line-height: 1.5;
+  max-width: 78ch;
+}
+.capstone .primary {
+  background: white;
+  color: var(--ink);
+}
+.capstone .secondary {
+  color: var(--ink);
+}
+.leadBook {
+  font-size: 1.14rem; line-height:1.6;
+  color: var(--ink);
+}
+.bookSplit details[open] summary {
+  margin-bottom: 15px;
+}
+#paperText {
+  height: 260px;
+  font: 1rem/1.5 monospace;
+}
+.printAnswer {
+  display: none;
+  white-space: pre-wrap;
+}
+.college a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+.college input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+}
+@media (max-width: 1000px) {
+  .collegeGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .termBar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .subjectLine {
+    padding: 16px;
+    grid-template-columns: 28px minmax(0, 1fr) 27px;
+  }
+}
+@media (max-width: 780px) {
+  .facHead,
+  .bookSplit,
+  .courseRows,
+  .catlist {
+    grid-template-columns: 1fr;
+  }
+  .facHead .collegeArt {
+    grid-row: 1;
+    aspect-ratio: 1.9;
+  }
+  .facHead > .stack {
+    gap: 12px;
+  }
+  .college .row {
+    gap: 10px;
+  }
+  .catControls {
+    grid-template-columns: 1fr;
+  }
+  .college {
+    gap: 17px;
+  }
+  .college h1 {
+    font-size: 2.45rem;
+  }
+  .stepNumber {
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 580px) {
+  .collegeGrid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .facTile {
+    grid-template-columns: 32% 1fr;
+    grid-template-rows: auto;
+    align-items: stretch;
+  }
+  .facTile .collegeArt {
+    aspect-ratio: auto;
+    align-self: center;
+    border-radius: 11px;
+    margin-left: 9px;
+    height: 85px;
+  }
+  .facInfo {
+    padding: 14px 12px 14px 22px;
+    gap: 5px;
+  }
+  .facInfo strong {
+    font-size: 1.33rem;
+  }
+  .facInfo small {
+    font-size: 0.81rem;
+  }
+  .termBar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .termBar button {
+    font-size: 0.81rem;
+  }
+  .subjectLine strong {
+    font-size: 1.01rem;
+  }
+  .subjectLine small {
+    font-size: 0.84rem;
+  }
+  .subjectLine {
+    gap: 8px;
+    padding: 13px 10px;
+  }
+  .leadBook {
+    font-size: 1.18rem;
+  }
+  .facMeter b {
+    font-size: 0.79rem;
+  }
+}
+@media print {
+  .printAnswer {
+    display: block;
+  }
+  #paperText {
+    display: none;
+  }
+  .termBar {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .facTile:hover,
+  .catItem:hover,
+  .subjectLine:hover {
+    transform: none;
+  }
+}

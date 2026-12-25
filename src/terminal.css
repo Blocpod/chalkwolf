@@ -1,0 +1,567 @@
+@font-face {
+  font-family: 'ChalkWolf Terminal';
+  src: url('@terminal@') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.brand img {
+  display: block;
+  width: 196px;
+  height: auto;
+}
+h1,
+h2,
+h3,
+.subjectName,
+.caption b,
+.frame .caption strong,
+.door strong,
+.topline h2,
+.description h2,
+.catItem strong,
+.subjectLine strong,
+.facInfo strong,
+.fieldCard strong,
+.stepNumber,
+.readings strong,
+.bookSplit summary {
+  font-family: var(--face);
+  font-synthesis: none;
+  font-weight: 400;
+  letter-spacing: -0.019em;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+h1,
+h2,
+.college h1,
+.campus h1,
+.story h2 {
+  line-height: 1.12;
+  letter-spacing: -0.023em;
+  text-wrap: balance;
+}
+h1 em,
+h2 em {
+  font-style: normal;
+}
+h1 em {
+  color: #e64210;
+}
+h1 {
+  font-size: clamp(2.3rem, 4.5vw, 4.25rem);
+}
+h2 {
+  font-size: clamp(1.65rem, 2.55vw, 2.6rem);
+}
+h3 {
+  font-size: 1.16rem;
+}
+.welcome h1 {
+  font-size: min(5.78vw, 87px);
+  line-height: 1.05;
+  letter-spacing: -0.018em;
+  word-spacing: -0.17em;
+}
+.facInfo strong,
+.fieldCard strong {
+  font-size: clamp(1.29rem, 1.77vw, 1.78rem);
+  word-spacing: -0.12em;
+}
+.facInfo,
+.subjectLine > span,
+.catItem > span,
+.door > span,
+.caption > span,
+.fbody,
+.welcome {
+  min-width: 0;
+}
+.catItem strong,
+.subjectLine strong {
+  font-size: 1.095rem;
+  line-height: 1.32;
+}
+.topline h2 {
+  font-size: clamp(1.18rem, 1.8vw, 1.65rem);
+}
+.title h1,
+.college h1,
+.campus h1 {
+  font-size: clamp(2.25rem, 4.28vw, 4rem);
+}
+.facHead h1,
+.fhero h1 {
+  font-size: clamp(2rem, 3.93vw, 3.8rem);
+}
+.facHead h1 {
+  word-spacing: -0.15em;
+}
+.fieldCard strong,
+.caption b,
+.facInfo strong,
+.subjectLine strong,
+.catItem strong,
+.door strong {
+  text-align: left;
+}
+.door strong {
+  font-size: clamp(1.04rem, 1.43vw, 1.48rem);
+}
+.bookSplit summary {
+  line-height: 1.38;
+}
+.bookSplit aside h3,
+.capstone h3 {
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.48;
+}
+dialog h2 {
+  font-size: clamp(1.45rem, 4.9vw, 1.88rem);
+}
+.subjectName {
+  font-size: 1.12rem;
+}
+@media (max-width: 1190px) {
+  .brand img {
+    width: 174px;
+  }
+}
+@media (max-width: 980px) {
+  .welcome h1 {
+    font-size: 6.2vw;
+  }
+  .brand img {
+    width: 158px;
+  }
+}
+@media (max-width: 780px) {
+  .facHead h1 {
+    font-size: min(8.6vw, 2.7rem);
+  }
+}
+@media (max-width: 730px) {
+  .brand img {
+    width: 160px;
+  }
+  .welcome h1 {
+    font-size: min(11.65vw, 4.2rem);
+    word-spacing: -0.17em;
+    line-height: 1.08;
+  }
+  .topline h2 {
+    font-size: 1.1rem;
+  }
+  .topline {
+    gap: 6px;
+  }
+  .topline button {
+    font-size: 0.85rem;
+  }
+  .facInfo strong,
+  .fieldCard strong {
+    font-size: 1.19rem;
+  }
+  .caption b,
+  .catItem strong,
+  .subjectLine strong,
+  .frame .caption strong {
+    font-size: 1rem;
+  }
+  h1,
+  .title h1,
+  .college h1,
+  .campus h1,
+  .story h2 {
+    font-size: min(8.8vw, 2.65rem);
+  }
+  h2 {
+    font-size: min(6.6vw, 1.9rem);
+  }
+  h3 {
+    font-size: 1.075rem;
+  }
+  .facHead h1 {
+    font-size: min(8.15vw, 2.55rem);
+  }
+  .fhero h1 {
+    font-size: min(8.15vw, 2.55rem);
+  }
+}
+@media (max-width: 420px) {
+  .topline h2 {
+    font-size: 4.22vw;
+  }
+  .topline button {
+    font-size: 3.18vw;
+    gap: 5px;
+  }
+  .topline button svg {
+    width: 16px;
+  }
+  .brand img {
+    width: 156px;
+  }
+}
+
+.cwMark {
+  stroke-width: 2;
+  stroke-linecap: square;
+  stroke-linejoin: round;
+}
+.profile .cwMark {
+  width: 23px;
+  height: 23px;
+}
+.welcome .actions {
+  gap: 8px;
+}
+.welcome .actions .chip {
+  gap: 7px;
+}
+.gallery {
+  padding-top: clamp(24px, 3.2vw, 54px);
+  gap: 18px;
+}
+.gallery .catControls {
+  grid-template-columns: minmax(230px, 1fr) minmax(205px, 23%) minmax(165px, 17%);
+  gap: 12px;
+}
+.catControls select,
+.findSubject {
+  min-width: 0;
+  min-height: 52px;
+  border: 1px solid #d8d6cd;
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 0 16px;
+}
+.findSubject {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.findSubject:focus-within {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.findSubject input[type='search'] {
+  outline: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  box-shadow: none;
+  font-weight: 400;
+  height: 44px;
+}
+.shortcuts .actions {
+  gap: 7px;
+}
+.gallery .shortcuts {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+}
+.switchView {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 14px;
+  background: #edece7;
+}
+.switchView button {
+  min-width: 38px;
+  min-height: 36px;
+  border-radius: 11px;
+  color: var(--dim);
+}
+.switchView button[aria-pressed='true'] {
+  background: var(--paper);
+  box-shadow: 0 1px 3px #3332;
+  color: var(--ink);
+}
+.gallery .catpage {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  gap: 6px;
+}
+.catpage b {
+  font: normal 1.1rem var(--face);
+}
+.catpage .actions {
+  font-size: 0.9rem;
+}
+.catpage .chip {
+  width: 35px;
+  padding: 0;
+}
+.catlist.grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+.catlist.grid .catItem {
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+  position: relative;
+}
+.catlist .cover,
+.volume {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.02;
+  overflow: hidden;
+}
+.volume svg {
+  width: 100%;
+  height: 100%;
+  stroke: none;
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+.volume > span {
+  position: absolute;
+  bottom: 8px;
+  left: 9px;
+  padding: 3px 5px;
+  border-radius: 3px;
+  font: normal 12px var(--face);
+}
+.catlist .catLabel {
+  display: block;
+  min-width: 0;
+}
+.grid .catLabel {
+  padding: 18px 40px 23px 18px;
+}
+.grid .catLabel strong {
+  font-size: clamp(1.06rem, 1.35vw, 1.3rem);
+  margin: 5px 0 0;
+}
+.catLabel small {
+  font-size: 0.815rem;
+  display: block;
+}
+.catItem > .cwMark {
+  width: 18px;
+  height: 18px;
+}
+.grid .catItem > .cwMark {
+  position: absolute;
+  right: 16px;
+  bottom: 21px;
+}
+.catlist.rows .catItem {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  padding: 12px 17px 12px 12px;
+  border-radius: 14px;
+}
+.catlist.rows .volume > span {
+  display: none;
+}
+.catlist.rows .cover,
+.catlist.rows .volume {
+  border-radius: 9px;
+}
+@media (max-width: 1160px) {
+  .catlist.grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+@media (max-width: 930px) {
+  .catlist.rows {
+    grid-template-columns: 1fr;
+  }
+  .catlist.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gallery .shortcuts .chip {
+    font-size: 0.81rem;
+    min-height: 32px;
+    padding: 5px 10px;
+  }
+}
+@media (max-width: 730px) {
+  .gallery {
+    gap: 13px;
+  }
+  .gallery .catControls {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 9px;
+  }
+  .findSubject {
+    grid-column: 1/-1;
+  }
+  .catControls select,
+  .findSubject {
+    min-height: 44px;
+    padding: 0 10px;
+  }
+  .gallery .catalogHeading .secondary {
+    font-size: 0.83rem;
+    padding: 8px 11px;
+  }
+  .gallery .catalogHeading h1 {
+    font-size: 7.35vw;
+  }
+  .gallery .catpage {
+    padding-top: 12px;
+  }
+  .catpage b {
+    font-size: 0.95rem;
+  }
+  .catpage .actions {
+    gap: 5px;
+    font-size: 0.8rem;
+  }
+  .catpage .chip {
+    min-height: 32px;
+    width: 32px;
+  }
+  .gallery .shortcuts .actions {
+    gap: 5px;
+  }
+  .gallery .shortcuts .actions .chip {
+    display: none;
+  }
+  .gallery .shortcuts .actions .chip:nth-child(-n + 3) {
+    display: inline-flex;
+  }
+  .gallery .shortcuts .actions .chip:nth-child(4) {
+    display: inline-flex;
+  }
+  .gallery .shortcuts .actions .chip:nth-child(4) {
+    font-size: 0;
+  }
+  .gallery .shortcuts .actions .chip:nth-child(4):after {
+    content: 'ML';
+    font-size: 0.81rem;
+  }
+  .catlist.grid {
+    gap: 12px;
+  }
+  .grid .catLabel {
+    padding: 12px;
+  }
+  .grid .catLabel strong {
+    font-size: 1rem;
+  }
+  .catLabel small {
+    font-size: 0.77rem;
+  }
+  .catlist.grid .cwMark {
+    display: none;
+  }
+  .catlist.rows .catItem {
+    grid-template-columns: 78px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 10px;
+  }
+}
+@media (max-width: 550px) {
+  .gallery .catalogHeading .secondary svg {
+    display: none;
+  }
+  .gallery .shortcuts .actions .chip:nth-child(4) {
+    display: none;
+  }
+  .catlist.grid {
+    grid-template-columns: 1fr;
+  }
+  .catlist.grid .catItem {
+    display: grid;
+    grid-template-columns: 32% minmax(0, 1fr);
+    align-items: center;
+  }
+  .grid .volume,
+  .grid .cover {
+    width: 100%;
+    margin: 9px 0 9px 9px;
+    border-radius: 10px;
+  }
+  .grid .volume > span {
+    display: none;
+  }
+  .grid .catLabel {
+    padding: 13px 10px 13px 21px;
+  }
+  .catlist.rows .catItem {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 10px 14px;
+  }
+  .rows .cover,
+  .rows .volume {
+    display: none;
+  }
+  .catlist.grid .volume,
+  .catlist.grid .cover {
+    min-height: 70px;
+  }
+}
+@media (max-width: 366px) {
+  .gallery .catalogHeading .secondary {
+    font-size: 0.73rem;
+  }
+  .gallery .shortcuts .actions .chip {
+    padding: 5px 8px;
+  }
+  .catpage b {
+    font-size: 0.84rem;
+  }
+  .catpage .actions {
+    font-size: 0.74rem;
+  }
+}
+
+@media (min-width: 731px) and (max-width: 990px), (min-width: 374px) and (max-width: 450px) {
+  .hero .welcome .actions {
+    gap: 5px;
+  }
+  .hero .welcome .chip {
+    gap: 4px;
+    padding-inline: 7px;
+    font-size: max(0.76rem, 12px);
+  }
+  .hero .welcome .chip svg {
+    width: 14px;
+  }
+}
+@media (max-width: 373px) {
+  .hero .welcome .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 731px) and (max-width: 870px) {
+  .hero .welcome .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 550px) {
+  .catlist.grid .catItem .cover {
+    min-height: 0;
+    aspect-ratio: 1.74;
+  }
+  .catlist.grid .catItem .volume {
+    min-height: 0;
+    aspect-ratio: 1.74;
+  }
+  .catlist.grid .catItem {
+    min-height: 84px;
+  }
+}

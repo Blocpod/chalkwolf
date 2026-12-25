@@ -1,0 +1,48 @@
+If a parcel is cut off in the photo, replacing the classifier may do less than moving the camera. Inspect the earliest point where information disappears.
+Treat a learned score as a suggestion. A missing permission must stop a restricted action even when the score is very high.
+An assistant rewarded only for shorter queues could close unanswered requests. Pair speed with a measure of resolved questions.
+Assigning red the code 2 and blue the code 1 does not make red twice as large. Codes identify categories without measuring distance.
+Keep the evidence constant when comparing prompts. Otherwise an improved answer could simply reflect a more informative input.
+A source can mention a museum without confirming its holiday hours. Check whether it establishes the exact detail at issue.
+Changing a destination after approval changes the action. Bind the approval to the reviewed content and destination together.
+A higher average can hide a newly broken behavior. Keep a small set of cases where any failure matters and inspect them separately.
+Two identical rooms may require different actions if only one traveler has a key. Merge histories only when the stored state preserves future choices.
+In an unweighted maze, first discovery by breadth-first traversal gives a shortest edge count. With unequal travel times this need not minimize time.
+Discovering the destination at cost 12 leaves open a cheaper route through a pending node at cost 4. With nonnegative edges, wait until the goal is removed at minimum cost.
+On a four-way grid, ignoring obstacles gives a lower bound. Allowing diagonal moves at unit cost can make that same estimate too high.
+An empty domain proves the current branch impossible. Nonempty domains alone do not prove that a joint solution exists.
+A move with possible rewards of 8 and −2 looks attractive under equal chance. Against a minimizing opponent its guaranteed reward is −2.
+The statement “if it rains, the path is wet” does not license the converse. A sprinkler is a counterexample to that inference.
+Give each person an identifier. Two authors with identical display names should remain distinct unless evidence supports merging them.
+If one in 100 objects is rare, even a good detector can produce more false alarms than true hits. Work with counts before interpreting a positive signal.
+When rain and a sprinkler independently cause wet grass, seeing wet grass can make the causes dependent. Learning one explanation reduces the need for the other.
+Information has little decision value if every possible observation leads to the same action. Subtract the cost of obtaining it before buying a test.
+A local shortcut may lose access to later rewards. Compare the entire sequence using one agreed horizon and discount convention.
+An action that achieves a late goal can undo an earlier one. Replay the whole plan and check the final state against all goals together.
+Lowercasing helps match ordinary words but can erase distinctions such as US and us. Keep character offsets into the original text for entity labels.
+A fast first pass limits what the expensive reranker can recover. Measure whether the correct passage reaches the shortlist before tuning the second pass.
+Knowing a scene contains people cannot tell you how many people it contains. Choose the annotation type by working backward from the required answer.
+A query and key determine a weight. If two values are equal, redistributing attention between them leaves their combined contribution unchanged.
+The most likely next token can lead to a less likely whole sequence. Compare products of conditional probabilities on a short branching tree.
+Overlapping passages help preserve context but can crowd the shortlist with near duplicates. Measure distinct evidence covered under a fixed token budget.
+A valid argument shape says nothing about permission. Check the operation against the requester’s allowed actions before dispatch.
+When a fact changes, keep the earlier event as history while updating the current fact. A search result should expose its observation time.
+A parent task with two decompositions gives the planner a choice. Within one decomposition all required subtasks must succeed in a valid order.
+Two local plans can be individually valid yet reserve one corridor at the same time. Share reservations and specify how long a losing agent may wait.
+Four failures among ten examples deserve different confidence from 400 among 1,000. Always report the denominator with a slice score.
+After finding a guaranteed score of 6, a maximizing player can ignore a rival branch once the minimizing reply forces 4 or less. Ordering changes work, not minimax value.
+A rarely visited child may deserve investigation despite a weaker mean. Decide whether backed-up scores use a fixed player perspective or alternate signs.
+Eliminating a variable can connect previously separate neighbors in a temporary factor. The largest intermediate table often determines feasibility.
+A sensing action can be valuable even with no immediate progress. Compare its cost against the expected improvement from choosing after the observation.
+Conditioning on a consequence of two causes can create an association between them. Draw the causal arrows before deciding which variables to adjust for.
+If reviewers consistently reward confident phrasing, an optimizer may amplify certainty even on unsupported answers. Audit cases where style and correctness conflict.
+A long prompt can delay the first token even if later tokens arrive quickly. Record prompt length, generated length and concurrent requests with both measurements.
+A perfectly consistent inference can still be false if the initial observation is wrong. Preserve uncertainty when converting perceptual outputs into logical facts.
+If the correct door depends on an unseen state and no action works in both states, success requires sensing or a change to the goal.
+With a fixed highest rival bid, winning above your private value hurts and losing below it sacrifices surplus. This is the key second-price argument for a single item.
+Random negatives can make retrieval seem easy. Contrast a red car with a blue car to test whether the representation preserves color.
+Two routers may dispatch the same number of assignments yet produce different queue delays. Inspect the busiest expert and dropped assignments separately.
+Move one clue without changing the question or distractors. Repeat at several lengths so a position effect is not confused with a larger document.
+A timeout can occur after a successful commit. Retrying with a new identifier can duplicate work. Query status and retain the original operation identity.
+Ablating a component may also reduce compute. Add a comparison that reallocates that budget so the component’s benefit can be separated from total resources.
+Write the smallest claim the evidence supports. Tie it to named populations, conditions and fallback behavior, then specify what would invalidate it.

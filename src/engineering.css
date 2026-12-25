@@ -1,0 +1,316 @@
+.i12,
+.i13,
+.i14,
+.i15,
+.i16,
+.i17 {
+  background-image: url(@mind@);
+}
+.i18,
+.i19,
+.i20,
+.i21,
+.i22,
+.i23 {
+  background-image: url(@volt@);
+}
+.i12,
+.i18 {
+  background-position: 0 0;
+}
+.i13,
+.i19 {
+  background-position: 50% 0;
+}
+.i14,
+.i20 {
+  background-position: 100% 0;
+}
+.i15,
+.i21 {
+  background-position: 0 100%;
+}
+.i16,
+.i22 {
+  background-position: 50% 100%;
+}
+.i17,
+.i23 {
+  background-position: 100% 100%;
+}
+.doors,
+.trackintro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-bottom: 36px;
+}
+.door {
+  display: grid;
+  grid-template-columns: 39% 1fr;
+  text-align: left;
+  gap: 24px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  padding-right: 12px;
+}
+.door .cover {
+  aspect-ratio: 1.62;
+  width: 100%;
+}
+.door strong {
+  display: block;
+  font-size: clamp(1.15rem, 1.8vw, 1.75rem);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+  margin: 4px 0 12px;
+}
+.door small,
+.techmeta,
+.subjectBlock small {
+  color: var(--dim);
+  font-size: 0.86rem;
+}
+.door svg {
+  vertical-align: middle;
+}
+.door:hover,
+.subjectBlock:focus-within {
+  border-color: var(--accent);
+}
+.curriculum {
+  padding: 24px 0;
+}
+.trackintro {
+  grid-template-columns: 1fr minmax(302px, 27%);
+  align-items: center;
+  gap: 4%;
+  margin: 16px 0 18px;
+}
+.trackintro h1 {
+  font-size: clamp(2.75rem, 5.1vw, 5.3rem);
+  margin: 10px 0 16px;
+  line-height: 1.02;
+}
+.trackintro p {
+  font-size: 1.12rem;
+  line-height: 1.42;
+  color: var(--dim);
+}
+.progressbox {
+  display: grid;
+  gap: 13px;
+  font-size: 0.9rem;
+}
+progress {
+  width: 100%;
+  height: 7px;
+  border: 0;
+  appearance: none;
+  background: #e9e7df;
+  border-radius: 12px;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #e9e7df;
+}
+progress::-webkit-progress-value {
+  background: var(--accent);
+}
+progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.subjectBlock {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.picture {
+  display: block;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.picture:focus-visible {
+  outline-offset: -4px;
+}
+.picture .cover {
+  aspect-ratio: 1.86;
+  transition: transform 0.38s;
+}
+.picture:hover .cover {
+  transform: scale(1.035);
+}
+.ord {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  border-radius: 30px;
+  background: var(--paper);
+  padding: 4px 13px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--ink);
+}
+.description {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+}
+.description p {
+  color: var(--dim);
+  line-height: 1.45;
+  flex: 1;
+}
+.description h2 {
+  font: 400 clamp(1.25rem, 1.7vw, 1.6rem) / 1.1 var(--face);
+  letter-spacing: -0.045em;
+}
+.description summary {
+  font-size: 0.93rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.description .stack {
+  gap: 0;
+  justify-items: start;
+}
+.description .row:last-child {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  font-size: 0.95rem;
+}
+.description .secondary {
+  padding: 7px 16px;
+}
+@media (max-width: 1080px) {
+  .door {
+    gap: 13px;
+    grid-template-columns: 36% 1fr;
+    padding: 10px;
+  }
+  .door .cover {
+    border-radius: 12px;
+    aspect-ratio: 1.38;
+  }
+  .curriculum .tiles {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 830px) {
+  .trackintro,
+  .doors {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .door {
+    grid-template-columns: 32% 1fr;
+  }
+  .door .cover {
+    aspect-ratio: 1.65;
+  }
+  .trackintro {
+    margin: 6px 0;
+  }
+  .progressbox {
+    max-width: 460px;
+  }
+}
+@media (max-width: 670px) {
+  .curriculum .tiles {
+    grid-template-columns: 1fr;
+  }
+  .door small {
+    font-size: 0.76rem;
+  }
+  .door .cover {
+    aspect-ratio: 1.25;
+  }
+  .door strong {
+    margin-bottom: 4px;
+  }
+  .description {
+    padding: 16px;
+  }
+  .trackintro h1 {
+    font-size: 2.65rem;
+  }
+  .curriculum > .row {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .curriculum > .row .chip {
+    font-size: 0.78rem;
+  }
+  .progressbox .row {
+    font-size: 0.85rem;
+    gap: 6px;
+  }
+  .door {
+    padding: 8px;
+  }
+  .doors {
+    gap: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .picture:hover .cover {
+    transform: none;
+  }
+}
+
+.frame .caption .chip {
+  flex: none;
+  white-space: nowrap;
+}
+.numbers {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  font-size: 0.92rem;
+}
+.numbers th,
+.numbers td {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--line);
+}
+#mathDetail {
+  max-height: 28rem;
+  overflow: auto;
+}
+#mathDetail ol {
+  padding-left: 21px;
+  margin-bottom: 16px;
+}
+#mathDetail li {
+  margin: 9px 0;
+}
+.techmeta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+@media (max-width: 850px) {
+  .techmeta {
+    order: 2;
+  }
+  .bench {
+    gap: 15px;
+  }
+  .numbers {
+    font-size: 0.82rem;
+  }
+}

@@ -1,0 +1,48 @@
+A row should represent one prediction opportunity. If a home appears monthly, distinguish the property identifier from the date of the observation.
+Changing a question from “how many days” to “late or on time” changes the target, loss and meaning of an error.
+Move the largest value farther away. The mean moves even if every rank stays the same, while the median can remain unchanged.
+Among 100 commuters, 30 take a bus and 12 of those travel early. The early share within bus riders is 12/30, not 12/100.
+A missing sensor reading may signal overload. Replacing it with a typical value can erase that signal unless absence is captured separately.
+Fit preprocessing on training observations only. A median computed across all rows lets the test distribution influence the model before scoring begins.
+A forecast with low error might simply track a repeating pattern. Ask whether it improves upon the same weekday from the previous week.
+A broad histogram can hide two narrow groups. Change bin width, inspect raw points and compare meaningful subgroups before interpreting a peak.
+Two positively scaled copies have cosine similarity one even when their lengths differ. The angle is undefined if either vector is zero.
+For a batch of n rows and d features, multiplying by a d by k weight matrix produces n rows of k scores. Check the shared dimension first.
+Estimate slope with a small symmetric change on either side. Extremely small changes can make rounding dominate the difference.
+A steep fitted slope may be driven by a single remote observation. Refit without it and compare both the slope and the prediction range.
+An error of ten contributes as much squared loss as one hundred errors of one. Decide whether that weighting reflects the task.
+A larger batch can reduce gradient noise but gives fewer updates per pass. Compare runs using both examples seen and update count.
+Probability estimates and decisions answer different questions. A well-calibrated probability can support different thresholds for different error costs.
+A detector that flags everything has perfect recall when positives exist. Precision then equals the positive fraction, which may be very small.
+Large numerical ranges dominate raw Euclidean distance. Scaling one axis can reverse which sample is nearest without changing any labels.
+A point can change class when a distant feature is rescaled. Inspect the actual voting examples before attributing a change to the choice of k.
+Splitting until every leaf is pure can memorize mislabeled rows. Compare training and validation errors as depth increases.
+Averaging helps less when all trees make the same mistakes. Randomizing candidate features can trade individual tree strength for lower correlation.
+A second learner is trained against what the first ensemble still gets wrong. A smaller learning rate usually needs more stages for a comparable fit.
+A very wide margin may require accepting some errors. The penalty determines how strongly the model resists margin violations.
+The centroid minimizes the sum of squared distances in a fixed group. Different initial centers can still produce different final partitions.
+PCA sees geometry and ignores class labels. An informative direction can have very low variance, so evaluate retained components on the actual task.
+When cross-validation selects a configuration, its winning score tends to be optimistic. Use an outer evaluation split to assess the selection procedure.
+Coefficients depend on feature units. Standardize where appropriate before comparing penalty effects across columns.
+With a beta prior, add successes to the first shape parameter and failures to the second. More prior mass makes the first few observations less influential.
+Two affine layers without a nonlinearity collapse into one affine map. More layers alone cannot bend a linear class boundary.
+A shared weight affects the loss by every route through which it is used. Forgetting one route gives a wrong derivative even if each local derivative is right.
+Large persistent gradients and large alternating gradients can have similar second moments. Their average directions tell a different story.
+A stride larger than one lowers output resolution and can discard fine detail. Moving the input by one pixel may then change which features are sampled.
+Passing a hidden state between chunks retains information in the forward pass. Detaching that state still prevents gradients from reaching earlier chunks.
+Random negatives may be too easy to teach fine distinctions. Carefully check that a difficult negative is not actually another valid positive.
+A wide autoencoder can copy its input without learning a useful abstraction. Test whether the code preserves information needed by a separate task.
+Predicting noise for one step and generating a complete sample are different evaluations. Compare sample quality and total network calls at fixed resolution.
+A centered moving average may include tomorrow’s values. Record the exact timestamp when each feature becomes available to the forecaster.
+A device still working when observation ends supplies a lower bound on lifetime. Treating that time as a failure biases the estimate.
+Two classifiers can make identical decisions while reporting very different confidence. Compare error rates within probability bins, including bin counts.
+For split conformal prediction, rank residuals at the ceiling of (n + 1) times desired coverage. A rank beyond n requires a conservative unbounded choice.
+A change in input frequencies alone does not identify a change in the conditional target law. Fresh labels help distinguish competing explanations.
+Choosing the most favorable metric after inspecting results changes the chance of a false discovery. Specify one main outcome before running the experiment.
+When a target action has positive probability but the logger never took it, ordinary importance weighting has no supporting evidence for that action.
+A bootstrapped target trades direct observation of the complete return for an estimate of what happens next. A biased value estimate can feed into future updates.
+Weighting participants by sample count estimates a different objective from weighting every participant equally. State which population the result represents.
+Fewer reported parameters do not guarantee faster inference. Measure actual latency and memory on the intended runtime with representative inputs.
+A pipeline waits for the first microbatch to reach later stages. More microbatches can reduce idle time while increasing scheduling overhead.
+Shuffling a strongly correlated feature may create combinations absent from real data. Inspect plausible alternative values before interpreting a score drop.
+A random seed alone cannot reproduce a result if the source rows or preprocessing changed. Preserve the data split, configuration, environment and evaluation procedure.

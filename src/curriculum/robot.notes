@@ -1,0 +1,48 @@
+A sensor reports what it can observe. A controller chooses how to respond. Test each link separately when a robot turns the wrong way.
+A robot at the same map location can face two different directions. A forward command then produces two different destinations.
+A rover can return to its starting point after traveling a long distance. Average speed can be positive while average velocity is zero.
+Ticks measure axle rotation. If the floor changes, the same recorded wheel motion can correspond to a different ground distance.
+An ideal reducer increases torque as speed falls. It cannot increase mechanical power, and real losses reduce output further.
+A joint describes relative motion between links. A rigid link can move through space without changing its own shape.
+If two guards become true together, an unspecified transition order makes results difficult to reproduce. Write an explicit priority or remove the overlap.
+Repeat a simulated run with half the time step. A large change in the endpoint suggests checking integration error before changing the controller.
+Center speed is the wheel-speed mean. Turning rate also depends on the difference between speeds and the distance between the wheels.
+For the bicycle approximation, turning radius equals wheelbase divided by steering tangent. Near zero steering the radius grows toward a straight path.
+An echo travels outward and back. A missing return can mean poor reflection or an out-of-range target, so it does not prove free space.
+A constant rate offset integrates into a growing angle error. Averaging reduces random scatter but leaves a systematic offset in place.
+Check the feedback sign by imagining an output just above target. The resulting action should reduce the error under the modeled dynamics.
+An integrator can continue to accumulate while the actuator is saturated. The accumulated command can prolong overshoot after the error changes sign.
+A single reference point cannot usually separate a wrong slope from a wrong offset. Use separated reference values and reserve another for validation.
+A loop that finishes on average within its period may still miss individual deadlines. Record worst observed latency as well as the mean.
+Label each transform with source and destination frames. Adjacent frames must match before multiplication, just as compatible units must match in arithmetic.
+A distal link rotates with every upstream joint. Summing link vectors without first expressing them in a common frame gives the wrong tip location.
+An endpoint inside a geometric reach circle can still be infeasible because of joint limits, collisions or a required tool orientation.
+Near a singular configuration, a modest desired tip velocity can require very large joint rates. Compare the requested rates with model limits.
+A small heading error can turn into a large sideways displacement over long travel. A position correction alone may leave the heading problem unresolved.
+A point path through a narrow opening may be useless for a wide robot. Enlarge obstacles by the body footprint before planning the center path.
+A range ray usually supports free space before a valid return. It supplies little information about cells behind the obstacle.
+A path describes where to go. A trajectory also specifies when to be there. The same geometry can require very different peak accelerations.
+A mass farther from a rotational axis contributes more inertia. Reusing one fixed inertia across arm configurations can hide large model errors.
+Static friction adjusts up to a bound. It need not equal the friction coefficient times normal force when little tangential force is required.
+A stable final grip is insufficient if the hand cannot reach it. Evaluate clearance along the approach, not only at the final pose.
+Under perspective projection, doubling depth halves image displacement from the principal point for a fixed lateral offset.
+Repeated tiles may have similar descriptors. Check whether candidate matches fit one physically coherent camera transformation before trusting them.
+A large residual could mean a bad sensor reading or a poor prediction. The gain reflects estimated uncertainty in both sources.
+Two similar corridors can produce two distinct pose clusters. Averaging the clusters might put the robot inside a wall.
+A false revisit constraint can deform an entire map. Check geometric consistency before letting that edge influence every pose.
+An accurate estimate at one operating point does not establish observability. Look for distinct initial states that generate the same measurement sequence.
+Uniform samples can miss a narrow passage repeatedly. Failure within one sampling budget does not prove that no path exists.
+The optimizer predicts many actions but normally applies only the first. A fresh observation can change the planned remainder at the next cycle.
+A very stiff simulated interaction can need a smaller integration step. Compare the numerical response at two rates before inferring instability in the ideal model.
+Training only on successful routes leaves the learner little guidance when it drifts. Collect corrections from the states its own policy visits.
+Assigning the closest robot to each job independently can give one robot several jobs. Solve for the complete assignment under capacity constraints.
+Arrival order can differ from acquisition order. Compare timestamps in a common clock frame before combining sensor messages.
+Repeated runs can tightly cluster around an incorrect result. Report spread and deviation from an independent reference separately.
+A left perturbation and a right perturbation express increments in different frames. State the frame before interpreting the components of a twist.
+The pseudoinverse can amplify components along weak singular directions. Damping limits amplification at the cost of exact tracking.
+Relative measurements alone leave a global transformation undetermined. A reference pose removes that ambiguity without adding new relative observations.
+If every run has the same constant speed, several combinations of friction and drive parameters may explain the data equally well.
+Randomizing visual appearance does little for a mismatch in physical delay. Choose variation ranges from the mechanisms suspected to matter.
+A large simulation step may skip a contact and place a body below the surface. Locate the crossing time before applying the velocity reset.
+A timely message may carry an old observation. Monitor both arrival intervals and acquisition age to distinguish silence from stale data.
+An aggregate success rate can conceal a consistent failure in one narrow scenario. Preserve per-condition counts and representative failure traces.

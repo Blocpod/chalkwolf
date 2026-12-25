@@ -1,0 +1,48 @@
+Read print("Hello") from the inside out. The quotes delimit the string and are not part of what print displays. Save the file before comparing a run with an edit.
+After a = 3 and b = a, setting a = 8 leaves b bound to 3. Assignment evaluates the right side before changing the left binding.
+For a positive divisor, quotient times divisor plus remainder reconstructs the dividend. Python rounds floor division down even when the dividend is negative.
+In "planet"[1:4], position 1 is included and position 4 is excluded. The result is "lan". Adjacent half-open slices join without duplicating a character.
+The text "3" joined with "4" produces "34". Converting both before addition produces 7. Reject inputs that cannot represent the requested quantity.
+An if and an elif choose at most one branch. Two separate if statements may both run when their conditions overlap.
+In range(1, 4) the loop visits 1, 2 and 3. Starting a sum at zero also gives a defined result when there are no values.
+Printing a result lets a person see it. Returning a result lets another function calculate with it. In Python a function without an explicit result returns None.
+A shallow copy duplicates the outer list. For a nested list, changing a shared inner row can change what both outer lists display.
+A dictionary keeps one value per key. Setting a key twice replaces the old value, so counting requires reading the previous count before adding one.
+A JSON array preserves order. A round trip through JSON can change Python tuples into lists, so test the types that matter to your application.
+Catch a specific exception close to the operation that can cause it. Catching every exception can hide an unrelated bug in the recovery block.
+Work backward from the first incorrect state. A later exception may simply expose a value that was damaged much earlier.
+A test should fail for the intended defect. Deliberately substitute an incorrect boundary in a temporary example and verify that the assertion catches it.
+A branch name can move to a new commit. Recording a commit identifier makes a comparison reproducible after the branch advances.
+An instance attribute belongs to one object. A mutable class attribute can accidentally share one collection among every instance.
+Doubling input size roughly doubles a linear scan and quadruples a full pairwise comparison. Count operations before comparing wall-clock timings.
+A base case is insufficient if the recursive step can move away from it. Identify an integer measure that decreases toward termination.
+For a lower-bound search, preserve the first possible answer within a shrinking interval. Returning an arbitrary equal element fails when duplicates matter.
+A stable merge chooses the left record first on equal keys. That small tie rule can preserve an earlier sort by a second field.
+The next removal distinguishes these containers. Insert the same three jobs, change their priorities and predict which one leaves first.
+A sparse graph stores relatively few neighbor entries compared with all possible pairs. Dense storage buys direct lookup at a space cost.
+Two recursive calls can ask for the same state. Reusing its answer is valid only when the cache key includes every input that affects the result.
+A join may multiply rows when a key matches several records. Count rows before and after joining to avoid silently inflating totals.
+A visually reordered layout may still have an unexpected keyboard order. Start with a meaningful source order before styling the page.
+A click on a nested icon can reach a listener on the list. Distinguish the original target from the element where the handler was registered.
+A type annotation helps tools check code but may not validate external data at runtime. Check incoming values before assuming they satisfy a declared type.
+An empty collection can be a successful result. Distinguish an existing collection with zero matches from a missing resource.
+Starting two independent requests before awaiting them can overlap their waits. Work that depends on the first result must still wait for that result.
+A small retained view can keep a large underlying buffer reachable. Inspect the references that remain after an operation finishes.
+Two threads can each observe a free slot before either claims it. Check the condition and update shared state within the same protected operation.
+Threads share process memory but keep separate execution states. A switch can preserve both stacks without making concurrent updates atomic.
+A transaction can commit all of its own changes together and still participate in a concurrency anomaly. Analyze isolation separately from atomicity.
+An index that supports equality on one column may be poor for ordered range scans. Compare rows visited and storage overhead for the actual query.
+Two strict majorities of the same group overlap. This fact helps coordination protocols, but correct decisions also depend on voting and log rules.
+An expired value and an evicted value both cause misses for different reasons. Measure freshness and capacity separately before adjusting cache size.
+A consumer can finish work before its acknowledgment arrives. Redelivery then repeats a completed request unless the effect is recorded with its identity.
+The expression 2 + 3 * 4 contains five tokens. Its syntax tree groups multiplication first, while a type checker addresses whether the operands support it.
+A fold with initial value zero gives zero on an empty sum. The corresponding identity for multiplication is one. Choose the initial value deliberately.
+A service that accepts a clock interface can be tested at a fixed instant. Construction code chooses the real clock outside the service.
+An analysis may conservatively include paths that never execute. A warning can indicate possible behavior without proving that a real input reaches it.
+A closure can retain a binding whose value changes later. Predict the result by following how the language captures variables, not by copying source text.
+Returning a view into a short-lived local buffer would leave the caller without valid storage. Return owned data or relate the view to longer-lived input.
+With p ideal workers, completion time is at least both work divided by p and the longest dependency chain. The larger bound limits speedup.
+If a stage takes ten percent of total time, even removing it entirely can save only ten percent. Measure the complete workload after each change.
+A monthly average can conceal a long interruption. Report the observation window and affected users alongside a single success fraction.
+For a sorted-output contract, checking order alone accepts an empty result. Require preservation of every input item and its multiplicity as well.
+Average demand is only a starting point. A design operating at full utilization has no spare service capacity for bursts or recovery after a worker fails.
