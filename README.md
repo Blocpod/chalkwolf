@@ -1,10 +1,10 @@
-# ChalkWolf 0.7
+# ChalkWolf 0.7.1
 
 Explore 264 subjects, 1,096 short lessons and 5,480 assessment prompts in a portable, offline learning studio. The 24 existing subjects and 72 lab challenges remain available. The five new sequences contain 48 subjects each, 240 practical assignments and 30 capstone projects.
 
 ![Discover the curriculum](screens/chalkwolf1360.png)
 
-[Launch ChalkWolf](https://chalkwolf.vercel.app) · [Browse the curriculum](CURRICULUM.md) · [Contribute](CONTRIBUTING.md)
+[Launch ChalkWolf](https://chalkwolf.org) · [Browse the curriculum](CURRICULUM.md) · [Contribute](CONTRIBUTING.md)
 
 The public edition uses browser storage. You can start without an account. Use Settings to download a backup before switching browsers, devices or domains. The AI tutor and local profiles require the optional server.
 
@@ -12,9 +12,11 @@ The public edition uses browser storage. You can start without an account. Use S
 
 The header uses the H wordmark with the #07 wolf. ChalkWolf Terminal is the matching custom display font. Its 118 glyphs include every character used by the built-in subject and lesson titles. The local webfont travels inside index.html. Body text and navigation use a system sans serif, and characters outside the font’s coverage use browser fallbacks.
 
-Open All subjects to browse the illustrated gallery. Switch to list view using the lines icon beside the field shortcuts. The field and level menus work together with search. Original courses have their own illustrations. The five newer fields use numbered geometric covers.
+Open All subjects to browse the illustrated gallery. Switch to list view using the lines icon beside the field shortcuts. The field and level menus work together with search. All 264 subjects have individual illustrations. The 240 new covers follow their subjects into the guides and stay matched when you search or filter.
 
 ![All subjects](screens/subjects1360.png)
+
+![Artificial intelligence covers on page two](screens/ai1360.png)
 
 ## Choose a starting point
 
@@ -147,6 +149,8 @@ The service forwards the question, topic, lesson, stage, mode and counts of atte
 
 The installable font is type/ChalkWolf-Terminal.ttf. The embedded version comes from src/terminal.woff. src/brand.svg is the complete vector logo and src/icon.svg is the separate wolf. Interface symbols are in src/symbols.js, the gallery covers are in src/gallery.js and the display rules are in src/terminal.css.
 
+The original 24 covers are unchanged. The five specialist fields have 20 WebP sheets in `src/art/`. Each sheet contains 12 illustrations in a three-column, four-row grid. The [cover index](src/art/index.json) pairs each cell with a permanent subject ID and its title. The build checks the mapping and generates CSS using `artwork.mjs`. The portable file embeds all art. The published site requests only the sheets used by visible elements. The illustrations are editorial metaphors and should never be used as circuit diagrams or assembly instructions.
+
 The standard app build uses the supplied WOFF file. To edit the font, install Python 3, fontTools and Inkscape with its command-line interface. From the project root run python type/build.py and then node build.mjs. The script reads the wordmark strokes from src/brand.svg in their original order, adds the rest of the character set and builds the font files. If replacing the logo independently, retain a copy of the original SVG for font builds.
 
 ## Publish
@@ -158,7 +162,8 @@ Run `node publish.mjs` to build the static site. Vercel reads `vercel.json` and 
 Edit the 24 original packs in src/core-packs.json. The five sets of new subject rows in src/curriculum use a pipe delimiter. Each row has a title, three concepts with definitions and two scenarios each, a calculation template and a project. Matching .notes files supply the instructional paragraphs in subject order. expert.txt gives each field eight advanced methods and cases with feedback. src/syllabus.mjs compiles these records. src/academy.js supplies navigation, assignment storage and capstones. Building regenerates src/packs.json and index.html. Update the curriculum document separately if you edit the sequence.
 
 - Run npm run build after editing source. The build packages the browser code, illustrations, subject data and styles into index.html.
-- Run npm test with Node 24 for the 356 engine, pack, lab, planner, recall, account and server checks.
+- Run npm test with Node 24 for the 358 engine, pack, lab, planner, recall, account and server checks.
+- Run `node publish.mjs` followed by `python tests/artwork.py` with Playwright and Chromium to verify cover mapping, asset loading, pagination and the filtered guide in both builds.
 - The optional Python Playwright scripts tests/browser.py, tests/tracks.py, tests/campus.py, tests/academy.py, tests/typography.py and tests/labs.py use a separate Chromium installation. Set CHROMIUM to its executable and EVIDENCE to an output directory if desired. They start isolated local servers on ports 18787 and 18788. The profile test uses a temporary home directory.
 - The core engine, project measurements and recall rules live in src/core-engine.mjs, src/projects.mjs, src/technical.mjs and src/recall.mjs. The browser shares those modules with the tests. The profile store is in src/store.mjs. The optional server receives only the saved profile when the learner requests a save.
 - Export one subject from Settings for an example of the pack format. subject-pack.schema.json describes the full format. The runtime additionally checks graph cycles, ID collisions, question content and answer indexes. Legacy packs missing separate checks are marked practice only.

@@ -1,3 +1,4 @@
+import { artworkCSS } from './artwork.mjs';
 import { readFileSync as read, writeFileSync as write } from 'node:fs';
 import { normalizePack, validatePack, fullSet } from './src/core-engine.mjs';
 const source = (x) => read('src/' + x, 'utf8');
@@ -88,7 +89,8 @@ let js =
   '\n' +
   source('mix.js') +
   '\nshow();connect();';
-write(
-  'index.html',
-  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ChalkWolf · Discover</title><link rel="icon" href="${embedded('icon.svg', 'image/svg+xml')}"><style>${css}</style></head><body><header></header><div id="notice" role="status"></div><main tabindex="-1"></main><dialog aria-labelledby="heading"></dialog><div id="toast" role="status"></div><script>'use strict';\n${js}</script></body></html>`,
-);
+export function page(urlFor) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ChalkWolf · Discover</title><link rel="icon" href="${embedded('icon.svg', 'image/svg+xml')}"><style>${css}
+${artworkCSS(packs, urlFor)}</style></head><body><header></header><div id="notice" role="status"></div><main tabindex="-1"></main><dialog aria-labelledby="heading"></dialog><div id="toast" role="status"></div><script>'use strict';\n${js}</script></body></html>`;
+}
+write('index.html', page(file => embedded(file, 'image/webp')));

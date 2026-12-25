@@ -226,10 +226,7 @@ const path = () => db.paths[db.active],
 const title = (p) => titles[order.indexOf(p.id)] || esc(p.title);
 const cover = (id, small = false) =>
   built[id]?.school
-    ? '<span aria-hidden="true" class="cover schoolCover schoolArt' +
-      Object.keys(colleges).indexOf(built[id].school) +
-      (small ? ' small' : '') +
-      '"></span>'
+    ? `<span aria-hidden="true" class="cover${small ? ' small' : ''}" data-art="${id}"></span>`
     : '<span aria-hidden="true" class="cover i' +
       (order.includes(id) ? order.indexOf(id) : 4) +
       (small ? ' small' : '') +

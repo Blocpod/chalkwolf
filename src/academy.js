@@ -179,7 +179,7 @@ function catalogResults() {
             const p = packs[id],
               school = isCourse(id);
             return btn(
-              `${volume(id)}<span class="catLabel"><small>${esc(p.domain || 'Other')} · ${school ? p.level : p.competencies.length + ' skills'}</small><strong>${title(p)}</strong></span>${icon('open')}`,
+              `${cover(id)}<span class="catLabel"><small>${esc(p.domain || 'Other')} · ${school ? p.level : p.competencies.length + ' skills'}</small><strong>${title(p)}</strong></span>${icon('open')}`,
               (school ? 'book:' : 'pick:') + id,
               'catItem',
             );
@@ -234,7 +234,7 @@ function bookPage() {
  <div class="row"><h3>Lesson sequence</h3>${primary(db.paths[id] ? 'Resume' : 'Begin subject', 'pick:' + id)}</div>
  ${p.competencies.map((c, i) => `<details class="panel"><summary>${db.paths[id]?.done.includes(c.id) ? '✓' : pad(i + 1)} &nbsp; ${esc(c.title)}</summary>${lesson(c)}</details>`).join('')}
  <div class="row">${n ? btn('← Previous', 'book:' + schoolId(p.school, n - 1), 'link') : ''}${n < 47 ? btn('Next subject →', 'book:' + schoolId(p.school, n + 1), 'link') : ''}</div></article>
- <aside class="stack"><article class="panel stack"><span class="eyebrow">Practical assignment</span><h3>${esc(p.project)}</h3>${btn('Open workspace', 'brief:' + id)}${n ? btn('Review first · ' + built[schoolId(p.school, n - 1)].title, 'book:' + schoolId(p.school, n - 1), 'link') : ''}</article>
+ <aside class="stack">${cover(id)}<article class="panel stack"><span class="eyebrow">Practical assignment</span><h3>${esc(p.project)}</h3>${btn('Open workspace', 'brief:' + id)}${n ? btn('Review first · ' + built[schoolId(p.school, n - 1)].title, 'book:' + schoolId(p.school, n - 1), 'link') : ''}</article>
  <div id="drill" class="panel stack">${drillCard()}</div></aside></div></section>`;
 }
 function drillCard() {

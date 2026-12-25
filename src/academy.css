@@ -6,14 +6,12 @@
   gap: 20px;
   margin-bottom: 30px;
 }
-.collegeArt,
-.cover.schoolCover:not(.small) {
+.collegeArt {
   display: block;
   aspect-ratio: 1.74;
   width: 100%;
 }
-.collegeArt,
-.cover.schoolCover {
+.collegeArt {
   background-image: url(@schools@);
   background-size: 304% 204%;
 }
@@ -205,6 +203,10 @@
 .leadBook {
   font-size: 1.14rem; line-height:1.6;
   color: var(--ink);
+}
+.bookSplit aside > .cover {
+  width: 100%;
+  border-radius: 16px;
 }
 .bookSplit details[open] summary {
   margin-bottom: 15px;
